@@ -1,0 +1,9 @@
+node
+#method1
+
+npm install -D typescript ts-node
+npx tsc --init
+
+
+#method 2
+npm install -g tsx 
